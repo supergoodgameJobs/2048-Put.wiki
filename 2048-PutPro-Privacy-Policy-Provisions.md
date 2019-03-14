@@ -1,5 +1,4 @@
 2048 PutPro Data Use Details
-
 1. Save game scores to local and read local game scores.
 
 2 Access Facebook statistics and sharing, statistics of game installation data, player activity data and statistics related to game event data
