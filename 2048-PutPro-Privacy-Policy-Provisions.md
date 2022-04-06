@@ -2,7 +2,7 @@
 
 1 Save game scores to local and read local game scores.
 
-2 Access Facebook statistics and sharing, statistics of game installation data, player activity data and statistics related to game event data
+2 android native share is used
 
 
 
@@ -10,4 +10,4 @@ Privacy policy:
 
 1 Game score related data are only stored locally
 
-2 Facebook Statistics and Sharing Follows Facebook Privacy Policy Provisions
+2 android native share Privacy policy
