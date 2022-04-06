@@ -12,4 +12,4 @@ Privacy policy:
 
 2 android native share Privacy policy
 
-3 Screenshots when share the game in play
+3 gameshots when share the game in play
