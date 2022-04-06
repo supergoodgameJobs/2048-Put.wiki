@@ -11,3 +11,5 @@ Privacy policy:
 1 Game score related data are only stored locally
 
 2 android native share Privacy policy
+
+3 Screenshots when share the game in play
