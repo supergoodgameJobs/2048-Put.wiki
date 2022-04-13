@@ -13,3 +13,7 @@ Privacy policy:
 2 android native share Privacy policy
 
 3 gameshots when share the game in play
+
+4 just network permissions
+
+5 No data collection and sharing to third parties
