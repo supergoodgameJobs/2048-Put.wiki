@@ -1,0 +1,1 @@
+此声明为iTunes Connect移除的APP的作废-此应用不再提交声明，仅限于iTunes Connect里APP里的隐私权链接查看，特此声明。
