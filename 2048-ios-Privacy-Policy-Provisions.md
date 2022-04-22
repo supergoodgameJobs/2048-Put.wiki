@@ -1,4 +1,4 @@
-2048 putpro Data Use Details:
+2048 Data Use Details:
 
 1 Save game scores to local and read local game scores.
 
